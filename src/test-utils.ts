@@ -1,24 +1,4 @@
-import { describe, it, expect } from 'vitest';
-import { render, screen } from '@testing-library/react';
-
-/**
- * Test utilities for dashboard testing
- */
-
-describe('Testing Utilities', () => {
-  it('should support rendering React components', () => {
-    const TestComponent = () => <div>Test</div>;
-    render(<TestComponent />);
-    expect(screen.getByText(/Test/)).toBeInTheDocument();
-  });
-
-  it('should provide DOM testing library utilities', () => {
-    render(<button>Click me</button>);
-    const button = screen.getByRole('button');
-    expect(button).toBeInTheDocument();
-    expect(button).toHaveTextContent('Click me');
-  });
-});
+import { screen } from '@testing-library/react';
 
 /**
  * Mock data generators for testing
